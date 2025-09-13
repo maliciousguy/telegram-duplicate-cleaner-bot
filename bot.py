@@ -7,7 +7,7 @@ from telegram.ext import Application, MessageHandler, filters, CommandHandler, C
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
-BOT_TOKEN = "8179443044:AAELv6wT7gvF4sD_7y4VElUMlLlQ0SonmMA"
+BOT_TOKEN = "your bot token"
 
 message_store = {}
 EXPIRATION_TIME = 24 * 60 * 60  # 24 hours in seconds
